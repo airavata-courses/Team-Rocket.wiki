@@ -1,5 +1,5 @@
-**# Utopia**
-Gets you the right music based on your mood!
+# Utopia <br />
+Gets you the right music based on your mood! <br />
 
 Features:
 1. Choose your mood and get matching songs
