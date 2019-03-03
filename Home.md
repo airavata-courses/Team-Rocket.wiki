@@ -44,7 +44,7 @@ This [link](http://149.165.170.7:8080/view/Utopia%20Jobs/job/Job_UI/) is entry p
 
 The UI service is hosted at [this address](http://149.165.169.248:3000/). We recommend Chrome browser.
 
-## CHALLENGES FACED
+## Challenges Faced
 
 • **ZOOKEEPER SERVICE REGISTRATION**<br />
 We faced issues while implementing service registration-creating nodes and understanding directory structure with z-nodes.
