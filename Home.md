@@ -24,14 +24,14 @@ Using this application as a user I should be able to:
 
 ## Improvements from Project-1
 
-• API GATEWAY<br />
+• **API GATEWAY**<br />
 Previously all API calls were made by UI, which increased the load on React front-end. To overcome this problem we created API gateway that handles and directs all REST calls from mircoservices. UI is now purely presentation layer of the app.
 
-• ZOOKEEPER<br />
+• **ZOOKEEPER**<br />
 Service registration and discovery was implemented using Zookeeper. All services run on different virtual machines and they are registered with Zookeeper so that API Gateway can discover services dynamically without knowing their actual addresses before. If any service goes down, and is run on a different machine, the API Gateway will get their address from Zookeeper as it maintains a registry of services.
 
-• RABBITMQ<br />
+• **RabbitMQ**<br />
 Messaging queue is implemented for sending emails to new accounts that are registered with Utopia.
 
-• JENKINS CI/CD<br />
+• **JENKINS CI/CD**<br />
 Whenever Project-2 branch receives a new commit, all services are deployed automatically on respective VMs(we have implemented Master-Worker configuration for Jenkins).
