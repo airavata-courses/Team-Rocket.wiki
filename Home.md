@@ -44,4 +44,16 @@ This [link](http://149.165.170.7:8080/view/Utopia%20Jobs/job/Job_UI/) is entry p
 
 The UI service is hosted at [this address](http://149.165.169.248:3000/). We recommend Chrome browser.
 
+## CHALLENGES FACED
+
+• **ZOOKEEPER SERVICE REGISTRATION**
+We faced issues while implementing service registration-creating nodes and understanding directory structure with z-nodes.
+
+• **MASTER WORKER CONFIGURATION IN JENKINS**
+Jenkins Master was unable to authorize with Worker through SSH due to improper permissions in Worker machines. This was resolved by making Master and Worker users ars sudoers.
+
+• **UNTIMELY SERVICE EXPIRY**
+Services were being killed automatically even when nohup was provided. As a fix, BUILD_ID=dontKillMe was added as prefix. This is a known issue #113.
+
+ 
 
