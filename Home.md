@@ -21,9 +21,9 @@ Features:
 Using this application as a user I should be able to:
 
 • Listen to songs based on mood.<br />• Search for songs by name.<br />• Listen to recommended songs.<br />• View my history and profile.<br /><br /> 
-### Future User Stories:
+### Future Enhancements:
 
-• Context based recommendations.<br />• Custom Playlists.<br />• Social networking.
+• Context based recommendations<br />• Custom Playlists<br />• Social networking<br />• Write unit tests and include it in Jenkins pipeline
 
 ## Improvements from Project-1
 
