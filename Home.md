@@ -36,11 +36,12 @@ Service registration and discovery was implemented using Zookeeper. All services
 • **RabbitMQ**<br />
 Messaging queue is implemented for sending emails to new accounts that are registered with Utopia.
 
+• **JENKINS CI/CD**<br />
+Whenever Project-2 branch receives a new commit, all services are deployed automatically on respective VMs(we have implemented Master-Worker configuration for Jenkins).
+
 ## Instructions for building
 This [link](http://149.165.170.7:8080/view/Utopia%20Jobs/job/Job_UI/) is entry point for Jenkins pipeline. Building this job (Job_UI) will sequentially trigger all other jobs.
 
 The UI service is hosted at [this address](http://149.165.169.248:3000/). We recommend Chrome browser.
 
 
-• **JENKINS CI/CD**<br />
-Whenever Project-2 branch receives a new commit, all services are deployed automatically on respective VMs(we have implemented Master-Worker configuration for Jenkins).
