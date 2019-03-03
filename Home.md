@@ -9,8 +9,11 @@ Features:
 ## Napkin diagram
 ![Napkin diagram](https://github.com/airavata-courses/Team-Rocket/blob/Project-1/NapkinDiagram.PNG)
 
-## Architecture diagram (Milestone 1)
-![Arch_diag](https://github.com/airavata-courses/Team-Rocket/blob/Project-1/Architecture_milestone_1.png)
+## Architecture diagram (Milestone 2)
+![Arch_diag](https://github.com/airavata-courses/Team-Rocket/blob/Project-2/Architecture_milestone_2.png)
+
+## Sequence Diagram
+![Seq_diag](https://github.com/airavata-courses/Team-Rocket/blob/Project-2/SequenceDiagram.png)
 
 
 ## User Stories
