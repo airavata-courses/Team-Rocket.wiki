@@ -40,9 +40,12 @@ Messaging queue is implemented for sending emails to new accounts that are regis
 Whenever Project-2 branch receives a new commit, all services are deployed automatically on respective VMs(we have implemented Master-Worker configuration for Jenkins).
 
 ## Instructions for building
-This [link](http://149.165.170.7:8080/view/Utopia%20Jobs/job/Job_UI/) is entry point for Jenkins pipeline. Building this job (Job_UI) will sequentially trigger all other jobs.
+### Prerequisite You need to have a Spotify account
+
+This [link](http://149.165.170.7:8080/job/Job_ZK_Clean/) is the entry point for Jenkins pipeline. Building this job (Job_ZK_Clean) will restart Zookeeper and sequentially trigger all other jobs.
 
 The UI service is hosted at [this address](http://149.165.169.248:3000/). We recommend Chrome browser.
+**NOTE**: After initial log-in, there is a significant delay (3-4 mins) to fetch the first set of songs (either by search/clicking a mood tile) This is a known [issue](https://github.com/airavata-courses/Team-Rocket/issues/112)
 
 ## Challenges Faced
 
