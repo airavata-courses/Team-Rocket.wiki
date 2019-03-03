@@ -46,14 +46,14 @@ The UI service is hosted at [this address](http://149.165.169.248:3000/). We rec
 
 ## CHALLENGES FACED
 
-• **ZOOKEEPER SERVICE REGISTRATION**
+• **ZOOKEEPER SERVICE REGISTRATION**<br />
 We faced issues while implementing service registration-creating nodes and understanding directory structure with z-nodes.
 
-• **MASTER WORKER CONFIGURATION IN JENKINS**
+• **MASTER WORKER CONFIGURATION IN JENKINS**<br />
 Jenkins Master was unable to authorize with Worker through SSH due to improper permissions in Worker machines. This was resolved by making Master and Worker users ars sudoers.
 
-• **UNTIMELY SERVICE EXPIRY**
-Services were being killed automatically even when nohup was provided. As a fix, BUILD_ID=dontKillMe was added as prefix. This is a known issue #113.
+• **UNTIMELY SERVICE EXPIRY**<br />
+Services were being killed automatically even when nohup was provided. As a fix, BUILD_ID=dontKillMe was added as prefix. This is a known issue [#113](https://github.com/airavata-courses/Team-Rocket/issues/113).
 
  
 
