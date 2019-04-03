@@ -33,7 +33,7 @@ Password: 1234<br>
 
 ### Kubernetes<br>
 Kubernetes cluster has 4 worker nodes.<br>
-Fault tolerance can be tested through the [dashboard](http://149.165.171.8:30291)<br>
+Fault tolerance can be tested through the [dashboard](https://149.165.171.8:30291)<br>
 • Click on Pods from the side menu<br>
 • Choose any running pod and click on the three dots icon to get the delete option<br>
 • You can view the status of newly generated pod as well<br>
