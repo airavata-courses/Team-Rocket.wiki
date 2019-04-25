@@ -5,7 +5,8 @@
 * Blue green deployment
 * OpenID Connect Login <br />
 <br />
-## Architecture Diagram
+
+## Architecture Diagram<br />
 
 ## Multi-cloud deployment <br />
 Used HAProxy to act as intermediary between TACC and IU. <br />
