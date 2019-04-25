@@ -22,12 +22,12 @@ Kubernetes has been deployed on IU and TACC cloud instances.
 [IU](https://149.165.171.8:30291) <br />
 Contact us for login token <br />
 
-Jenkins dashboard
+## Jenkins dashboard
 [http://149.165.170.7:8080](http://149.165.170.7:8080) <br />
-Contact us for credentials <br />
-Jobs of importance: <br />
+Contact us for credentials <br /><br />
+_Jobs of importance:_ <br />
 kubernetes_deployment <br />
-kubernetes_deployment_blue <br />
+kubernetes_deployment_blue <br /> <br />
 
 ## Steps to test this milestone
 ### Website should be accessed from the below URL only
@@ -47,7 +47,7 @@ Note: Spotify login is required in order to fetch Spotify token for the API call
 * All task branches will be merged to Project-4-Blue branch whenever there is a pull request and it will update the TACC jet stream instances through Jenkins job. Hence this will be blue instance now.
 * Project-4-Blue branch will be merged to Project-4 through pull request and it will update the IU jet stream instances through Jenkins job. When this step is done, both the jet stream instances will be at the same code level.
 
-###Testing Blue-Green Deployment:
+### Testing Blue-Green Deployment:
 * Do a dummy commit to Project-4-Blue branch.
 * Jenkins Job (kubernetes_deployment_blue) will be triggered and TACC jet stream will be updated.
 * Keep refreshing the browser till the change is visible, because the HAProxy can redirect you to any one the instances, TACC (new version) or IU (old version),  in a round robin fashion.
