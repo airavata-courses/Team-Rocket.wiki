@@ -5,7 +5,6 @@
 * Blue green deployment
 * OpenID Connect Login <br />
 <br />
-
 ## Architecture Diagram
 
 ## Multi-cloud deployment <br />
