@@ -7,7 +7,7 @@
 <br />
 
 ## Architecture Diagram<br />
-
+![](https://github.com/airavata-courses/Team-Rocket/blob/Project-4-Blue/Architecture_milestone_4.png)
 ## Multi-cloud deployment <br />
 Used HAProxy to act as intermediary between TACC and IU. <br />
 We deployed only 1 HAProxy (IU cloud), which load balances across TACC instances as well <br />
